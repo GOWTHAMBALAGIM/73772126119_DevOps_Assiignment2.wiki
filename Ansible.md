@@ -1,4 +1,4 @@
-### 2)Ansible:
+### Ansible:
 ## Using Local Variables:
 ![image](https://github.com/GOWTHAMBALAGIM/73772126119_DevOps_Assiignment2/assets/158243889/212c3618-ca80-4a3d-9d10-89a32ca40e52)
 # execution
